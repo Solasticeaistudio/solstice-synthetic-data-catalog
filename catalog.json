@@ -1,0 +1,63 @@
+{
+  "catalog": "solstice-synthetic-data-catalog",
+  "version": "1.0.0",
+  "generated_at": "2026-06-10",
+  "datasets": [
+    {
+      "id": "saas_growth",
+      "name": "SaaS Growth Pack",
+      "status": "public_sample",
+      "domains": ["saas", "analytics", "business_intelligence"],
+      "best_for": ["dashboard demos", "BI onboarding", "SaaS metric QA"],
+      "public_repo": "https://github.com/Solasticeaistudio/solstice-dataforge-samples"
+    },
+    {
+      "id": "frontier_robotics",
+      "name": "Frontier Robotics Sample",
+      "status": "public_sample",
+      "domains": ["robotics", "agent_reasoning", "operations"],
+      "best_for": ["task execution analytics", "agent traces", "robotics demos"],
+      "public_repo": "https://github.com/Solasticeaistudio/solstice-dataforge-samples"
+    },
+    {
+      "id": "synthetic_enterprise_ops",
+      "name": "Synthetic Enterprise Operations Sample",
+      "status": "public_sample",
+      "domains": ["enterprise_ai", "rag", "workflow_automation"],
+      "best_for": ["enterprise search", "agent evaluation", "audit-friendly recommendations"],
+      "public_repo": "https://github.com/Solasticeaistudio/synthetic-enterprise-ops-sample"
+    },
+    {
+      "id": "behavioral_health_operations",
+      "name": "Behavioral Health Operations",
+      "status": "card_only",
+      "domains": ["healthcare", "operations", "quality"],
+      "best_for": ["workflow demos", "quality dashboards", "patient-flow simulation"],
+      "card": "dataset-cards/behavioral-health-operations.md"
+    },
+    {
+      "id": "residential_energy_simulation",
+      "name": "Residential Energy Simulation",
+      "status": "card_only",
+      "domains": ["energy", "vpp", "subscriber_economics"],
+      "best_for": ["portfolio dashboards", "dispatch simulation", "outage resilience analytics"],
+      "card": "dataset-cards/residential-energy-simulation.md"
+    },
+    {
+      "id": "frontier_multiverse_decision_intelligence",
+      "name": "Frontier Multiverse Decision Intelligence",
+      "status": "card_only",
+      "domains": ["ai_infrastructure", "resilience", "decision_intelligence"],
+      "best_for": ["counterfactual planning", "runtime trace demos", "resilience operations"],
+      "card": "dataset-cards/frontier-multiverse-decision-intelligence.md"
+    },
+    {
+      "id": "sima_coding_agent_tasks",
+      "name": "SIMA Coding Agent Tasks",
+      "status": "card_only",
+      "domains": ["coding_agents", "software_engineering", "evaluation"],
+      "best_for": ["coding agent tests", "workflow decomposition", "tool-use evaluation"],
+      "card": "dataset-cards/sima-coding-agent-tasks.md"
+    }
+  ]
+}
